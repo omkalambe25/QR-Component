@@ -12,47 +12,47 @@
 }
 body{
     background-color: var(--slate-300);
-    font-size: clamp(0.875rem, 0.82rem + 0.25vw, 1rem);
+    font-size: 15px;
     font-family: var(--outfit);
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 3rem;
-    gap: 1rem;
+    padding: 50px;
+    gap: 16px;
     justify-content: center;
 }
 img{
     width: 100%;
-    border-radius: 0.8rem;
+    border-radius: 15px;
 }
 .main-header{
     color: var(--slate-900);
     text-align: center;
     font-weight: 700;
-    font-size: 1.3rem;
+    font-size: 20px;
 }
 .container{
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 1rem 1rem 2.5rem 1rem;
+    padding: 15px 15px 35px 15px;
     background-color: var(--white);
-    max-width: 18rem;
-    gap: 1.2rem;
-    border-radius: 1.5rem;
+    max-width: 280px;
+    gap: 19px;
+    border-radius: 15px;
 }
 .sub-container{
-    padding: 0.3rem;
+    padding: 5px;
     display: flex;
     flex-direction: column;
-    gap: 0.7rem;
+    gap: 12px;
 }
 .main-text{
     color: var(--slate-500);
     text-align: center;
     font-weight: 400;
-    font-size: clamp(0.875rem, 0.82rem + 0.25vw, 1rem);
+    font-size: 15px;
 }
 footer{
     text-align: center;
