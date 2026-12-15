@@ -16,9 +16,9 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 ## Overview
 A QR code component built using HTML and CSS.
 
-Live Site link:-
+Live Site link:- https://omkalambe25.github.io/QR-Component/
 
-Github Repo Link:-
+Github Repo Link:- https://github.com/omkalambe25/QR-Component
 
 ### Screenshot
 
