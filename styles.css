@@ -29,17 +29,24 @@ img{
     color: var(--slate-900);
     text-align: center;
     font-weight: 700;
+    font-size: 1.3rem;
 }
 .container{
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 1rem 1rem 2.8rem 1rem;
+    padding: 1rem 1rem 2.5rem 1rem;
     background-color: var(--white);
     max-width: 18rem;
-    gap: 1.5rem;
+    gap: 1.2rem;
     border-radius: 1.5rem;
+}
+.sub-container{
+    padding: 0.3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
 }
 .main-text{
     color: var(--slate-500);
