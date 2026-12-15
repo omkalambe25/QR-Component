@@ -18,7 +18,7 @@ A QR code component built using HTML and CSS.
 
 Live Site link:-
 
-Github Repo Link:-
+Github Repo Link:- https://github.com/omkalambe25/QR-Component
 
 ### Screenshot
 
